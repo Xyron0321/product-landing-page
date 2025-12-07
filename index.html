@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Landing Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header id="header">
+    <img id="header-img" src="https://via.placeholder.com/120x50" alt="Brand Logo" />
+    <nav id="nav-bar">
+      <a class="nav-link" href="#features">Features</a>
+      <a class="nav-link" href="#video-section">Demo</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <h1>Level up your workflow</h1>
+    <p>Simple, fast, and reliable product to boost your productivity.</p>
+    <a href="#contact" class="btn">Get started</a>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <h2>Features</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>Performance</h3>
+        <p>Optimized for speed and efficiency.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Responsive</h3>
+        <p>Looks great on any device.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Secure</h3>
+        <p>Best practices built in.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video -->
+  <section id="video-section">
+    <h2>Watch the demo</h2>
+    <iframe
+      id="video"
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+      title="Product Demo"
+      frameborder="0"
+      allowfullscreen
+    ></iframe>
+  </section>
+
+  <!-- Contact / Form -->
+  <section id="contact">
+    <h2>Stay in the loop</h2>
+    <form id="form" action="https://www.freecodecamp.com/email-submit">
+      <label for="email">Email address</label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        placeholder="you@example.com"
+        required
+      />
+      <input id="submit" type="submit" value="Notify me" />
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FlowBoost Inc.</p>
+  </footer>
+
+  <!-- FreeCodeCamp test script -->
+  <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
